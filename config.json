@@ -22,7 +22,7 @@
     "telephone": "04 75 96 97 00"
   },
   "depot": {
-    "endpoint": "https://n8n.srv1040760.hstgr.cloud/webhook/pav-photo"
+    "endpoint": "https://serveur.mairie-albon.fr/webhook/pav-photo"
   },
   "mentions": {
     "source": "classeur de la commune, feuilles Référentiel et Observations"
